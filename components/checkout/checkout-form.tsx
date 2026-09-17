@@ -56,7 +56,7 @@ export function CheckoutForm() {
       )}
 
       <Container className="py-8 md:py-12">
-      <h1 className="mb-8 text-3xl font-semibold tracking-tight">Checkout</h1>
+      <h1 className="mb-8 font-serif text-3xl font-medium tracking-tight">Checkout</h1>
 
       <form onSubmit={handlePlaceOrder}>
         <div className="grid gap-10 lg:grid-cols-5">
@@ -158,18 +158,23 @@ export function CheckoutForm() {
           </div>
 
           <div className="lg:col-span-2">
-            <div className="sticky top-24 rounded-lg border border-border p-6">
+            <div className="sticky top-24 border border-border bg-card p-6">
               <h2 className="text-lg font-semibold">Order Summary</h2>
 
               <div className="mt-4 max-h-64 space-y-3 overflow-y-auto">
                 {items.map((item) => (
-                  <div key={item.product.id} className="flex gap-3">
-                    <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded border border-border">
+                  <div key={`${item.product.id}-${JSON.stringify(item.selectedVariants ?? {})}`} className="flex gap-3">
+                    <div className="relative h-14 w-14 shrink-0 overflow-hidden bg-muted">
                       <Image src={item.product.images[0]} alt={item.product.name} fill className="object-cover" sizes="56px" />
                     </div>
                     <div className="flex-1">
                       <p className="text-sm font-medium line-clamp-1">{item.product.name}</p>
-                      <p className="text-xs text-muted-foreground">Qty: {item.quantity}</p>
+                      <p className="text-xs text-muted-foreground">
+                        Qty: {item.quantity}
+                        {item.selectedVariants
+                          ? ` · ${Object.values(item.selectedVariants).filter(Boolean).join(" · ")}`
+                          : ""}
+                      </p>
                     </div>
                     <p className="text-sm font-medium">
                       {formatPrice(getEffectivePrice(item.product) * item.quantity)}

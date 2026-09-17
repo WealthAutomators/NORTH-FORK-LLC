@@ -1,20 +1,17 @@
-# AAM Partners LLC
+# NORTH FORK
 
-A production-quality, reusable ecommerce storefront template built with Next.js App Router, TypeScript, and Tailwind CSS.
+Storefront for NORTH FORK LLC — a curated East Coast lifestyle shop for home, outdoors, travel, apparel, and gifts.
 
-This is the master template for AAM Partners LLC — a general marketplace selling electronics, home essentials, beauty, toys, pet supplies, and more. Duplicate this repository and swap brand assets, colors, and data to launch new stores without rewriting components.
+Built on the existing Next.js ecommerce engine (App Router, React, TypeScript, Tailwind CSS, localStorage cart/wishlist). No backend and no live payments.
 
-## Tech Stack
+## Stack
 
-- **Next.js 15** (App Router)
-- **TypeScript**
-- **Tailwind CSS v4**
-- **shadcn/ui** (Radix primitives)
-- **Lucide Icons**
-- **Framer Motion** (subtle animations)
-- **Embla Carousel**
-- **React Context** (cart, wishlist, recently viewed)
-- **localStorage** persistence (no backend)
+- Next.js App Router
+- TypeScript
+- Tailwind CSS v4
+- shadcn/ui (Radix primitives)
+- Framer Motion
+- Embla Carousel
 
 ## Getting Started
 
@@ -26,75 +23,31 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000).
 
 ```bash
-npm run build   # Production build
-npm run start   # Start production server
+npm run build
+npm run start
 ```
 
-## Customizing for a New Store
+## Images
 
-To rebrand this template for a new store, edit **only** these files:
-
-| What to change | Where |
-|---|---|
-| Company name, contact, social | `data/company.ts` |
-| Brand colors | `styles/theme.ts` + `app/globals.css` |
-| Navigation & footer links | `data/navigation.ts` |
-| Categories | `data/categories.ts` |
-| Products | `data/products.ts` |
-| Homepage content | `data/homepage.ts` |
-| Testimonials | `data/testimonials.ts` |
-| Logo | `public/logo/` |
-| Hero images | `public/hero/` |
-| Banners | `public/banners/` |
-| Category images | `public/categories/` |
-| Product images | `public/products/` |
-
-Regenerate placeholder SVGs after changing products:
+Catalog and homepage photography is downloaded from Unsplash using public image URLs (no client-side API key):
 
 ```bash
-node scripts/generate-images.mjs
+npm run images:unsplash
 ```
 
-## Project Structure
+Optional product-name search (requires `UNSPLASH_ACCESS_KEY` in `.env.local`, never committed):
 
+```bash
+npm run images:products
 ```
-app/                  # Next.js pages (App Router)
-components/
-  navbar/             # Sticky navigation with search
-  footer/             # Four-column footer
-  homepage/           # Homepage sections
-  product/            # Product cards, gallery, quick view
-  cart/               # Cart page
-  checkout/           # Checkout flow
-  shop/               # Shop with filters
-  ui/                 # Reusable UI primitives
-data/                 # All store content (JSON-like TS files)
-lib/                  # Utilities and constants
-hooks/                # Custom React hooks
-context/              # Cart, wishlist, recently viewed
-public/               # Static assets
-styles/               # Theme color tokens
-types/                # TypeScript interfaces
-```
-
-## Features
-
-- Full homepage with 12 sections (hero, categories, deals, best sellers, etc.)
-- Working cart with add/remove/quantity and localStorage persistence
-- Working wishlist with localStorage persistence
-- Live search filtering in navbar and shop page
-- Quick view modal on product cards
-- Product detail page with gallery, accordion, related products
-- Shop page with sidebar filters, sorting, and pagination
-- Checkout with order summary and payment form
-- Fully responsive (mobile, tablet, desktop)
-- 26 products across 6 categories
 
 ## Checkout
 
-Use coupon code `SAVE10` on the cart page for a 10% discount.
+This is a demonstration checkout. Coupon code `SAVE10` applies 10% off on the cart page. No real payment is processed.
 
-## Brand Colors
+## Company
 
-- **Primary:** Royal Purple `#7C3AED`
-- **Accent:** Amber `#F59E0B`
+NORTH FORK LLC  
+3333 Noyac Rd  
+Sag Harbor, NY 11963  
+upperdeckllc3@gmail.com

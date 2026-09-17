@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import { getCategoryBySlug } from "@/data/categories";
 import { getProductsByCategory } from "@/data/products";
 import { Container } from "@/components/ui/container";
@@ -16,7 +17,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: CategoryPageProps) {
   const { slug } = await params;
   const category = getCategoryBySlug(slug);
-  if (!category) return { title: "Category Not Found" };
+  if (!category) return { title: "Collection Not Found" };
   return {
     title: category.name,
     description: category.description,
@@ -31,15 +32,26 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const products = getProductsByCategory(slug);
 
   return (
-    <Container className="py-8 md:py-12">
-      <h1 className="text-3xl font-semibold tracking-tight">{category.name}</h1>
-      <p className="mt-2 text-muted-foreground">{category.description}</p>
-      <p className="mt-1 text-sm text-muted-foreground">{products.length} products</p>
-      <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-6">
-        {products.map((product) => (
-          <ProductCard key={product.id} product={product} />
-        ))}
+    <>
+      <div className="relative min-h-[280px] overflow-hidden bg-muted md:min-h-[360px]">
+        <Image src={category.image} alt={category.name} fill className="object-cover" sizes="100vw" priority />
+        <div className="absolute inset-0 bg-foreground/40" />
+        <Container className="relative flex min-h-[280px] items-end pb-10 md:min-h-[360px]">
+          <div className="max-w-xl text-primary-foreground">
+            <p className="text-[11px] uppercase tracking-[0.22em]">Collection</p>
+            <h1 className="mt-2 font-serif text-4xl font-medium tracking-tight md:text-5xl">{category.name}</h1>
+            <p className="mt-3 text-sm text-primary-foreground/90 md:text-base">{category.description}</p>
+          </div>
+        </Container>
       </div>
-    </Container>
+      <Container className="py-10 md:py-14">
+        <p className="mb-8 text-sm text-muted-foreground">{products.length} products</p>
+        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-6">
+          {products.map((product) => (
+            <ProductCard key={product.id} product={product} />
+          ))}
+        </div>
+      </Container>
+    </>
   );
 }

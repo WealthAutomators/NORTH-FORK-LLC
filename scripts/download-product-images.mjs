@@ -2,7 +2,7 @@
  * Downloads product images from Unsplash Search API using product names.
  * Usage: UNSPLASH_ACCESS_KEY=your_key node scripts/download-product-images.mjs
  *
- * Rate limit: 1 search request per product (~26/hour for this catalog).
+ * Requires .env.local — never expose this key client-side.
  */
 import fs from "fs";
 import path from "path";
@@ -23,34 +23,33 @@ function loadEnvLocal() {
   }
 }
 
-/** Tailored search terms for better product-relevant results */
 const SEARCH_QUERIES = {
-  "wireless-earbuds": "wireless earbuds product",
-  "bluetooth-speaker": "portable bluetooth speaker",
-  "smart-power-strip": "smart power strip surge protector",
-  "electric-kettle": "electric glass kettle",
-  "air-fryer": "digital air fryer kitchen",
-  "coffee-grinder": "burr coffee grinder",
-  "bath-towel-set": "luxury bath towel set",
-  "shower-caddy-organizer": "shower caddy organizer",
-  "kids-learning-tablet": "kids learning tablet",
-  "stem-robot-kit": "STEM robot building kit toy",
-  "dog-bed": "orthopedic dog bed",
-  "pet-food-storage": "pet food storage container",
-  "vitamin-c-serum-set": "vitamin c skincare serum",
-  "hair-care-bundle": "shampoo conditioner hair care",
-  "yoga-mat": "yoga mat fitness",
-  "resistance-bands-set": "resistance bands exercise",
-  "standing-desk-lamp": "LED desk lamp office",
-  "ergonomic-mouse-pad": "ergonomic mouse pad wrist rest",
-  "leather-wallet": "leather wallet mens",
-  "sunglasses-classic": "polarized sunglasses",
-  "baby-monitor": "video baby monitor",
-  "soft-plush-blanket": "soft baby blanket plush",
-  "building-blocks-set": "building blocks toys children",
-  "board-game-family": "family board game",
-  "foam-roller": "foam roller fitness",
-  "essential-oil-diffuser": "essential oil diffuser",
+  "noyac-dinner-plates": "stoneware dinner plate table setting",
+  "oak-cutting-board": "oak wood cutting board kitchen",
+  "waffle-bath-towels": "waffle weave cotton bath towels",
+  "everyday-mug": "white stoneware coffee mug",
+  "woven-wool-rug": "woven wool rug living room",
+  "glass-table-lamp": "glass table lamp bedside",
+  "walnut-wall-clock": "walnut round wall clock",
+  "enamel-pendant-light": "enamel pendant light shade",
+  "wool-lounge-chair": "upholstered lounge armchair",
+  "tufted-accent-chair": "tufted accent chair ivory",
+  "potting-scoop": "garden potting scoop soil",
+  "haworthia-planter": "haworthia succulent potted",
+  "terracotta-cactus": "small cactus terracotta pot",
+  "canvas-market-tote": "canvas market tote bag",
+  "leather-daypack": "brown leather backpack",
+  "canvas-daypack": "black canvas backpack",
+  "leather-bifold": "brown leather bifold wallet",
+  "pocket-notebook": "clothbound pocket notebook",
+  "cotton-dress-shirt": "folded cotton dress shirts",
+  "wool-watch-cap": "wool knit beanie cap",
+  "field-jacket": "olive field jacket",
+  "washed-ball-cap": "washed cotton baseball cap",
+  "cotton-bomber": "cotton bomber jacket hanging",
+  "stoneware-vases": "speckled ceramic vases",
+  "stoneware-tea-set": "stoneware teapot cups table",
+  "espresso-cups": "ceramic espresso cups saucers",
 };
 
 function parseProducts() {
@@ -101,7 +100,7 @@ async function searchPhotos(accessKey, query, perPage = 2) {
 
 async function downloadImage(url) {
   const res = await fetch(url, {
-    headers: { "User-Agent": "AAMPartnersLLC/1.0 (product-images)" },
+    headers: { "User-Agent": "NorthForkLLC/1.0 (product-images)" },
     redirect: "follow",
   });
   if (!res.ok) throw new Error(`Download HTTP ${res.status}`);
@@ -144,7 +143,7 @@ async function main() {
   }
 
   const products = parseProducts();
-  console.log(`Fetching images for ${products.length} products (${products.length} API searches)...\n`);
+  console.log(`Fetching images for ${products.length} products...\n`);
 
   const usedPhotoIds = new Set();
   const usedHashes = new Set();
@@ -157,6 +156,11 @@ async function main() {
     const dest1 = path.join(PUBLIC, "products", `${product.slug}-1.jpg`);
     const dest2 = path.join(PUBLIC, "products", `${product.slug}-2.jpg`);
     fs.mkdirSync(path.dirname(dest1), { recursive: true });
+
+    if (fs.existsSync(dest1) && fs.existsSync(dest2)) {
+      console.log(`[${i + 1}/${products.length}] ${product.name}... skip (already present)`);
+      continue;
+    }
 
     process.stdout.write(`[${i + 1}/${products.length}] ${product.name}... `);
 

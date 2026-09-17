@@ -3,6 +3,7 @@ import { ShopContent } from "@/components/shop/shop-content";
 
 export const metadata = {
   title: "Shop",
+  description: "Shop home goods, outdoor pieces, travel essentials, apparel, and gifts from NORTH FORK.",
 };
 
 export default function ShopPage() {

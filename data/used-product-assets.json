@@ -1,0 +1,294 @@
+{
+  "store": "NORTH FORK LLC",
+  "sourceLibrary": "~/Documents/Ecommerce-Product-Library",
+  "generatedAt": "2026-09-16",
+  "notes": "Library assets were selected only after semantic product-type matching. Randomization was limited to compatible assets. Central library was not modified. Images were copied into public/products/.",
+  "assignments": [
+    {
+      "productId": "p1",
+      "productName": "Noyac Dinner Plates",
+      "slug": "noyac-dinner-plates",
+      "category": "Home & Living",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_137", "filename": "stoneware-dinner-plate-001.jpg", "localPath": "/products/noyac-dinner-plates-1.jpg" },
+        { "assetId": "asset_138", "filename": "stoneware-dinner-plate-002.jpg", "localPath": "/products/noyac-dinner-plates-2.jpg" }
+      ]
+    },
+    {
+      "productId": "p2",
+      "productName": "Wooden Cutting Board",
+      "slug": "oak-cutting-board",
+      "category": "Home & Living",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_142", "filename": "wooden-cutting-board-001.jpg", "localPath": "/products/oak-cutting-board-1.jpg" },
+        { "assetId": "asset_143", "filename": "wooden-cutting-board-002.jpg", "localPath": "/products/oak-cutting-board-2.jpg" }
+      ]
+    },
+    {
+      "productId": "p3",
+      "productName": "Cotton Bath Towels",
+      "slug": "waffle-bath-towels",
+      "category": "Home & Living",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_078", "filename": "bath-towel-set-001.jpg", "localPath": "/products/waffle-bath-towels-1.jpg" },
+        { "assetId": "asset_078", "filename": "bath-towel-set-001.jpg", "localPath": "/products/waffle-bath-towels-2.jpg", "note": "Only one compatible library image; reused for second gallery slot." }
+      ]
+    },
+    {
+      "productId": "p4",
+      "productName": "Everyday Ceramic Mug",
+      "slug": "everyday-mug",
+      "category": "Home & Living",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_126", "filename": "ceramic-mug-002.jpg", "localPath": "/products/everyday-mug-1.jpg" },
+        { "assetId": "asset_125", "filename": "ceramic-mug-001.jpg", "localPath": "/products/everyday-mug-2.jpg" }
+      ]
+    },
+    {
+      "productId": "p5",
+      "productName": "Patterned Woven Rug",
+      "slug": "woven-wool-rug",
+      "category": "Home & Living",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_121", "filename": "patterned-woven-rug-001.jpg", "localPath": "/products/woven-wool-rug-1.jpg" },
+        { "assetId": "asset_121", "filename": "patterned-woven-rug-001.jpg", "localPath": "/products/woven-wool-rug-2.jpg", "note": "Only one compatible library image; reused for second gallery slot." }
+      ]
+    },
+    {
+      "productId": "p6",
+      "productName": "Glass Table Lamp",
+      "slug": "glass-table-lamp",
+      "category": "Home & Living",
+      "source": "retained",
+      "reason": "Library lamps were a Tiffany glass shade and a brass chevron lamp, not a clear glass table lamp.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "glass-table-lamp-1.jpg", "localPath": "/products/glass-table-lamp-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p7",
+      "productName": "Walnut Wall Clock",
+      "slug": "walnut-wall-clock",
+      "category": "Home & Living",
+      "source": "retained",
+      "reason": "Library clock was a white plastic office clock, not walnut.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "walnut-wall-clock-1.jpg", "localPath": "/products/walnut-wall-clock-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p8",
+      "productName": "Enamel Pendant Light",
+      "slug": "enamel-pendant-light",
+      "category": "Home & Living",
+      "source": "retained",
+      "reason": "No suitable pendant match in the library.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "enamel-pendant-light-1.jpg", "localPath": "/products/enamel-pendant-light-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p9",
+      "productName": "Wool Lounge Chair",
+      "slug": "wool-lounge-chair",
+      "category": "Home & Living",
+      "source": "retained",
+      "reason": "Library armchair was a gilt rococo chair, not a wool lounge chair.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "wool-lounge-chair-1.jpg", "localPath": "/products/wool-lounge-chair-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p27",
+      "productName": "Tufted Accent Chair",
+      "slug": "tufted-accent-chair",
+      "category": "Home & Living",
+      "source": "retained",
+      "reason": "Same rococo armchair was the only chair match and would also duplicate p9.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "tufted-accent-chair-1.jpg", "localPath": "/products/tufted-accent-chair-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p10",
+      "productName": "Potting Scoop",
+      "slug": "potting-scoop",
+      "category": "Outdoors",
+      "source": "retained",
+      "reason": "Library garden tools were a red-handle trowel and fork set, not a potting scoop.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "potting-scoop-1.jpg", "localPath": "/products/potting-scoop-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p11",
+      "productName": "Haworthia Planter",
+      "slug": "haworthia-planter",
+      "category": "Outdoors",
+      "source": "retained",
+      "reason": "Library plant pots showed flowering plants, not haworthia.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "haworthia-planter-1.jpg", "localPath": "/products/haworthia-planter-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p12",
+      "productName": "Terracotta Cactus",
+      "slug": "terracotta-cactus",
+      "category": "Outdoors",
+      "source": "retained",
+      "reason": "No cactus asset in the library.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "terracotta-cactus-1.jpg", "localPath": "/products/terracotta-cactus-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p13",
+      "productName": "Canvas Market Tote",
+      "slug": "canvas-market-tote",
+      "category": "Outdoors",
+      "source": "retained",
+      "reason": "No tote bag match in the library.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "canvas-market-tote-1.jpg", "localPath": "/products/canvas-market-tote-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p14",
+      "productName": "Leather Daypack",
+      "slug": "leather-daypack",
+      "category": "Travel",
+      "source": "retained",
+      "reason": "Library bags were canvas rucksacks, a leather drawstring bucket, or a mustard travel pack — not a leather backpack.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "leather-daypack-1.jpg", "localPath": "/products/leather-daypack-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p15",
+      "productName": "Canvas Daypack",
+      "slug": "canvas-daypack",
+      "category": "Travel",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_189", "filename": "canvas-daypack-001.jpg", "localPath": "/products/canvas-daypack-1.jpg" },
+        { "assetId": "asset_189", "filename": "canvas-daypack-001.jpg", "localPath": "/products/canvas-daypack-2.jpg", "note": "Only one compatible library image; reused for second gallery slot." }
+      ]
+    },
+    {
+      "productId": "p16",
+      "productName": "Leather Bifold",
+      "slug": "leather-bifold",
+      "category": "Travel",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_010", "filename": "leather-wallet-001.jpg", "localPath": "/products/leather-bifold-1.jpg" },
+        { "assetId": "asset_011", "filename": "leather-wallet-002.jpg", "localPath": "/products/leather-bifold-2.jpg" }
+      ]
+    },
+    {
+      "productId": "p17",
+      "productName": "Hardcover Notebook",
+      "slug": "pocket-notebook",
+      "category": "Travel",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_146", "filename": "hardcover-notebook-001.jpg", "localPath": "/products/pocket-notebook-1.jpg" },
+        { "assetId": "asset_147", "filename": "hardcover-notebook-002.jpg", "localPath": "/products/pocket-notebook-2.jpg" }
+      ]
+    },
+    {
+      "productId": "p18",
+      "productName": "Cotton Dress Shirt",
+      "slug": "cotton-dress-shirt",
+      "category": "Apparel",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_031", "filename": "dress-shirt-001.jpg", "localPath": "/products/cotton-dress-shirt-1.jpg" },
+        { "assetId": "asset_031", "filename": "dress-shirt-001.jpg", "localPath": "/products/cotton-dress-shirt-2.jpg", "note": "Only one compatible library image; reused for second gallery slot." }
+      ]
+    },
+    {
+      "productId": "p19",
+      "productName": "Wool Watch Cap",
+      "slug": "wool-watch-cap",
+      "category": "Apparel",
+      "source": "retained",
+      "reason": "Library beanie was an orange alpine hike photo, a poor North Fork fit.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "wool-watch-cap-1.jpg", "localPath": "/products/wool-watch-cap-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p20",
+      "productName": "Field Jacket",
+      "slug": "field-jacket",
+      "category": "Apparel",
+      "source": "retained",
+      "reason": "No field jacket in the library; overshirt/denim/rain jackets were different garments.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "field-jacket-1.jpg", "localPath": "/products/field-jacket-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p21",
+      "productName": "Washed Ball Cap",
+      "slug": "washed-ball-cap",
+      "category": "Apparel",
+      "source": "retained",
+      "reason": "Library caps were a red logo hat and a structured burgundy snapback, not a washed unstructured cap.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "washed-ball-cap-1.jpg", "localPath": "/products/washed-ball-cap-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p22",
+      "productName": "Cotton Bomber",
+      "slug": "cotton-bomber",
+      "category": "Apparel",
+      "source": "retained",
+      "reason": "No bomber jacket match in the library.",
+      "assets": [
+        { "assetId": "local-retained", "filename": "cotton-bomber-1.jpg", "localPath": "/products/cotton-bomber-1.jpg" }
+      ]
+    },
+    {
+      "productId": "p23",
+      "productName": "Ceramic Vase",
+      "slug": "stoneware-vases",
+      "category": "Gifts",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_100", "filename": "ceramic-vase-001.jpg", "localPath": "/products/stoneware-vases-1.jpg" },
+        { "assetId": "asset_101", "filename": "ceramic-vase-002.jpg", "localPath": "/products/stoneware-vases-2.jpg" }
+      ]
+    },
+    {
+      "productId": "p24",
+      "productName": "Stoneware Teapot",
+      "slug": "stoneware-tea-set",
+      "category": "Gifts",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_140", "filename": "teapot-001.jpg", "localPath": "/products/stoneware-tea-set-1.jpg" },
+        { "assetId": "asset_140", "filename": "teapot-001.jpg", "localPath": "/products/stoneware-tea-set-2.jpg", "note": "Only one compatible library image; reused for second gallery slot." }
+      ]
+    },
+    {
+      "productId": "p26",
+      "productName": "Espresso Cup",
+      "slug": "espresso-cups",
+      "category": "Gifts",
+      "source": "library",
+      "assets": [
+        { "assetId": "asset_129", "filename": "espresso-cup-001.jpg", "localPath": "/products/espresso-cups-1.jpg" },
+        { "assetId": "asset_129", "filename": "espresso-cup-001.jpg", "localPath": "/products/espresso-cups-2.jpg", "note": "Only one compatible library image; reused for second gallery slot." }
+      ]
+    }
+  ]
+}

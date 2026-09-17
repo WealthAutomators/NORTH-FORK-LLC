@@ -1,10 +1,10 @@
 import { ProductReview, RatingBreakdown } from "@/types";
 
 const FIRST_NAMES = [
-  "Sarah", "James", "Emily", "Michael", "Jessica", "David", "Amanda", "Robert",
-  "Jennifer", "Chris", "Lauren", "Daniel", "Rachel", "Mark", "Ashley", "Brian",
-  "Nicole", "Kevin", "Stephanie", "Jason", "Michelle", "Ryan", "Laura", "Eric",
-  "Heather", "Matt", "Kimberly", "Andrew", "Lisa", "Thomas",
+  "Claire", "James", "Elena", "Thomas", "Margaret", "Andrew", "Nina", "Robert",
+  "Sophie", "Henry", "Lauren", "Daniel", "Rachel", "Mark", "Hannah", "Peter",
+  "Olivia", "William", "Kate", "Edward", "Lucy", "Michael", "Anna", "George",
+  "Isabel", "Charles", "Julia", "Benjamin", "Caroline", "Samuel",
 ];
 
 const LAST_INITIALS = "ABCDEFGHJKLMNPRSTW";
@@ -12,70 +12,70 @@ const LAST_INITIALS = "ABCDEFGHJKLMNPRSTW";
 const REVIEW_PHOTOS = Array.from({ length: 8 }, (_, i) => `/reviews/review-${i + 1}.jpg`);
 
 const REVIEW_TITLES_5 = [
-  "Absolutely love this",
-  "Best purchase I've made",
-  "Exceeded my expectations",
-  "Worth every penny",
-  "Perfect quality",
-  "Will buy again",
-  "Highly recommend",
-  "Exactly what I needed",
-  "Outstanding product",
-  "My new favorite",
-  "Couldn't be happier",
-  "Fantastic find",
-  "Great value for the price",
-  "Surpassed expectations",
-  "Works perfectly",
+  "In daily rotation already",
+  "Quietly excellent",
+  "Better in the room than in photos",
+  "Exactly as described",
+  "A keeper",
+  "Will order again",
+  "Well made",
+  "Just what we needed",
+  "Feels considered",
+  "Holds up",
+  "Glad we found this",
+  "Simple and right",
+  "Worth having",
+  "Settled in immediately",
+  "No notes",
 ];
 
 const REVIEW_TITLES_4 = [
-  "Very good, minor issue",
-  "Great overall",
+  "Very good, one small note",
+  "Solid overall",
   "Almost perfect",
-  "Good quality, slow shipping",
-  "Really nice, slightly smaller than expected",
-  "Solid purchase",
+  "Nice piece, slower shipping",
+  "Slightly smaller than expected",
   "Happy with it",
-  "Good but not perfect",
+  "Good everyday quality",
+  "Would buy again",
 ];
 
 const REVIEW_TITLES_3 = [
-  "Decent but expected more",
-  "It's okay",
-  "Average quality",
-  "Mixed feelings",
-  "Not bad, not great",
+  "Fine, not remarkable",
+  "Does the job",
+  "Average",
+  "Mixed",
+  "Neither here nor there",
 ];
 
 const BODIES_5 = [
-  "Ordered this along with a few other items and everything arrived well-packaged. Quality is exactly what you'd expect from a premium marketplace. Already planning my next order.",
-  "I've compared prices across several sites and this was the best deal. Product works flawlessly and shipping was faster than expected. Very impressed with AAM Partners.",
-  "Bought this as a gift and the recipient loved it. Packaging was neat, product feels premium, and it works exactly as described. Will definitely shop here again.",
-  "This has become a daily essential in our household. Build quality is solid, setup was easy, and it performs better than products I've paid twice as much for elsewhere.",
-  "Wasn't sure about ordering online but this exceeded all expectations. Arrived in two days, works perfectly out of the box, and customer support answered my pre-purchase questions quickly.",
-  "Third time ordering from AAM Partners and they never disappoint. Consistent quality, fair prices, and reliable shipping every single time. Highly recommend.",
-  "The product photos don't do it justice — it's even better in person. Sturdy construction, thoughtful design details, and great value for what you get.",
-  "Perfect for what I needed. Easy to use, well-made, and the price point is very competitive. My whole family has been using it daily since it arrived.",
-  "I read a lot of reviews before buying and I'm glad I went with this one. Does everything it promises and then some. Five stars without hesitation.",
-  "Fast delivery, great packaging, and a product that actually lives up to the description. It's rare to find all three — AAM Partners nailed it.",
-  "Replaced an older version of a similar product and this is a massive upgrade. Better materials, better performance, and it looks great too.",
-  "Ordered during a sale and still would have been happy at full price. Quality is top-notch and it integrated seamlessly into my daily routine.",
+  "Arrived well packed and looking as it should. The finish is honest, the weight feels right, and it has already joined the weekday routine.",
+  "We compared a few similar pieces and this was the one that felt least fussy. Quality is better than the price suggests.",
+  "Bought it as a gift and it was received without the usual polite hesitation — it looks like something you’d choose for yourself.",
+  "Simple, sturdy, and easy to live with. No extra hardware or branding shouting from the shelf.",
+  "Photographs undersell the texture. In person it has a quieter, more useful character.",
+  "Third order from NORTH FORK. Consistent packing, no surprises, and the pieces actually get used.",
+  "The stitching / glaze / grain (as relevant) is tidy. It does what it claims without ceremony.",
+  "Sits well with the rest of the house. Not decorative for its own sake.",
+  "Took it out the first weekend and it behaved. No snags, no cheap smell, no disappointment.",
+  "Fast enough delivery, careful wrapping, and a product that matches the copy. That combination is rarer than it should be.",
+  "Replaced something we’d been making do with. This is the better version: heavier, calmer, more durable.",
+  "Would have been glad at full price. As it is, it feels like a fair exchange.",
 ];
 
 const BODIES_4 = [
-  "Really happy with this purchase overall. Product quality is great and it works as expected. Took an extra day to ship but arrived in good condition.",
-  "Good product for the price. Does what it's supposed to do well. Only minor complaint is the instruction manual could be clearer, but setup was still manageable.",
-  "Solid quality and fast delivery. Gave 4 stars instead of 5 because it's slightly smaller than I imagined from the photos, but functionally it's excellent.",
-  "Very pleased with the purchase. Works great and looks good. One small cosmetic imperfection on arrival but nothing that affects performance.",
-  "Good value and reliable performance. Would recommend to others. Shipping was a bit slower than the estimate but the product itself is worth the wait.",
-  "Nice product that meets expectations. Quality materials and decent packaging. Lost one star because I wish there were more color options available.",
+  "Pleased overall. Quality is good and it works as described. Shipping took an extra day, which is the only reason it isn’t five.",
+  "A well-made piece. Directions could be clearer, but once in use it settled in.",
+  "Looks slightly smaller in the room than it did on screen, but the material and finish are excellent.",
+  "Arrived with a tiny mark that doesn’t affect use. Everything else is as it should be.",
+  "Reliable and well priced. I would order again. Delivery was a little slower than the estimate.",
+  "Nice object. Wish there were one more color, but the one we chose is wearing well.",
 ];
 
 const BODIES_3 = [
-  "It's fine for the price. Does the job but nothing particularly stood out. Shipping was quick which was a plus. Might look at alternatives next time.",
-  "Average product — works but I expected a bit more given the reviews. Might improve with more use. Customer service was helpful when I had questions.",
-  "Decent enough. Not bad quality but not amazing either. It serves its purpose. Would consider buying again if the price drops.",
+  "Fine for the price. It works. Nothing about it particularly stays with you.",
+  "Does what it should. I expected a bit more presence given the photos. Packing was careful.",
+  "Serviceable. Not a miss, not a favorite. Might look again if a different finish appears.",
 ];
 
 function hashString(str: string): number {
@@ -143,7 +143,7 @@ export function generateReviewsForProduct(productId: string, productName: string
     }
 
     if (i === 0) {
-      body = `${body.split(".")[0]}. The ${productName.toLowerCase()} specifically has been great — ${body.split(".").slice(1).join(".").trim()}`;
+      body = `The ${productName.toLowerCase()} has been in use since it arrived. ${body}`;
     }
 
     const daysAgo = Math.floor(rand() * 365) + 1;
