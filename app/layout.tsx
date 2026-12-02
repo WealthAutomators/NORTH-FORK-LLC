@@ -51,14 +51,6 @@ const organizationJsonLd = {
   alternateName: company.displayName,
   description: company.description,
   email: company.email,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: company.address.street,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    postalCode: company.address.zip,
-    addressCountry: "US",
-  },
 };
 
 export default function RootLayout({

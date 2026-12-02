@@ -71,10 +71,6 @@ export function Footer() {
                 <p className="font-medium text-foreground">{company.name}</p>
               </li>
               <li>
-                {company.address.street}<br />
-                {company.address.city}, {company.address.state} {company.address.zip}
-              </li>
-              <li>
                 <a href={`mailto:${company.email}`} className="transition-colors hover:text-foreground">
                   {company.email}
                 </a>
