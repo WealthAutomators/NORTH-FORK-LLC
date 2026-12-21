@@ -13,7 +13,7 @@ const ROOT = path.join(__dirname, "..");
 const PUBLIC = path.join(ROOT, "public");
 
 const PRODUCT_IMAGES = {
-  "noyac-dinner-plates": ["photo-1414235077428-338989a2e8c0"],
+  "stoneware-dinner-plates": ["photo-1414235077428-338989a2e8c0"],
   "oak-cutting-board": ["photo-1466637574441-749b8f19452f"],
   "waffle-bath-towels": ["photo-1507652313519-d4e9174996dd"],
   "everyday-mug": ["photo-1514228742587-6b1558fcca3d"],

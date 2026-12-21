@@ -48,6 +48,4 @@ This is a demonstration checkout. Coupon code `SAVE10` applies 10% off on the ca
 ## Company
 
 NORTH FORK LLC  
-3333 Noyac Rd  
-Sag Harbor, NY 11963  
 upperdeckllc3@gmail.com

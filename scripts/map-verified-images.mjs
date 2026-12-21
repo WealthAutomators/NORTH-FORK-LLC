@@ -33,7 +33,7 @@ function both(staged, slug) {
   write(staged, `products/${slug}-2.jpg`);
 }
 
-const plates = stage("products/noyac-dinner-plates-2.jpg");
+const plates = stage("products/stoneware-dinner-plates-2.jpg");
 const board = stage("products/oak-cutting-board-1.jpg");
 const towels = stage("products/waffle-bath-towels-2.jpg");
 const mug = stage("products/everyday-mug-1.jpg");
@@ -67,7 +67,7 @@ const kitchen = stage("products/linen-napkin-set-2.jpg");
 const about = stage("banners/about.jpg");
 const seasonal = stage("banners/seasonal.jpg");
 
-both(plates, "noyac-dinner-plates");
+both(plates, "stoneware-dinner-plates");
 both(board, "oak-cutting-board");
 both(towels, "waffle-bath-towels");
 both(mug, "everyday-mug");

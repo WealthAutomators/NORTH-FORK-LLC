@@ -6,13 +6,13 @@
   "assignments": [
     {
       "productId": "p1",
-      "productName": "Noyac Dinner Plates",
-      "slug": "noyac-dinner-plates",
+      "productName": "Stoneware Dinner Plates",
+      "slug": "stoneware-dinner-plates",
       "category": "Home & Living",
       "source": "library",
       "assets": [
-        { "assetId": "asset_137", "filename": "stoneware-dinner-plate-001.jpg", "localPath": "/products/noyac-dinner-plates-1.jpg" },
-        { "assetId": "asset_138", "filename": "stoneware-dinner-plate-002.jpg", "localPath": "/products/noyac-dinner-plates-2.jpg" }
+        { "assetId": "asset_137", "filename": "stoneware-dinner-plate-001.jpg", "localPath": "/products/stoneware-dinner-plates-1.jpg" },
+        { "assetId": "asset_138", "filename": "stoneware-dinner-plate-002.jpg", "localPath": "/products/stoneware-dinner-plates-2.jpg" }
       ]
     },
     {

@@ -3,11 +3,11 @@ import { Product } from "@/types";
 export const products: Product[] = [
   {
     id: "p1",
-    slug: "noyac-dinner-plates",
-    name: "Noyac Dinner Plates",
+    slug: "stoneware-dinner-plates",
+    name: "Stoneware Dinner Plates",
     category: "Home & Living",
     categorySlug: "home-living",
-    images: ["/products/noyac-dinner-plates-1.jpg", "/products/noyac-dinner-plates-2.jpg"],
+    images: ["/products/stoneware-dinner-plates-1.jpg", "/products/stoneware-dinner-plates-2.jpg"],
     shortDescription: "Stoneware plates, celadon and clay",
     description:
       "A set of four stoneware dinner plates. One glaze is a fluted celadon; the other is a warmer clay slip. Made for a weekday meal as much as a Saturday table.",

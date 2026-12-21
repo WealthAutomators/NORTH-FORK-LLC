@@ -78,7 +78,7 @@ export const homepageDealsSlugs = [
 ] as const;
 
 export const homepageFeaturedSlugs = [
-  "noyac-dinner-plates",
+  "stoneware-dinner-plates",
   "leather-daypack",
   "field-jacket",
   "oak-cutting-board",
@@ -99,7 +99,7 @@ export const homepageNewArrivalSlugs = [
 
 export const homepageBestsellerSlugs = [
   "waffle-bath-towels",
-  "noyac-dinner-plates",
+  "stoneware-dinner-plates",
   "canvas-market-tote",
   "everyday-mug",
   "leather-daypack",

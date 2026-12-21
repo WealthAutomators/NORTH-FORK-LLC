@@ -24,7 +24,7 @@ function loadEnvLocal() {
 }
 
 const SEARCH_QUERIES = {
-  "noyac-dinner-plates": "stoneware dinner plate table setting",
+  "stoneware-dinner-plates": "stoneware dinner plate table setting",
   "oak-cutting-board": "oak wood cutting board kitchen",
   "waffle-bath-towels": "waffle weave cotton bath towels",
   "everyday-mug": "white stoneware coffee mug",
